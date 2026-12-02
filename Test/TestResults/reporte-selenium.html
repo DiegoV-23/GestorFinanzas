@@ -1,0 +1,87 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Reporte QA - GestorFinanzas</title>
+  <style>
+    *{box-sizing:border-box}
+    body{max-width:1120px;margin:0 auto;padding:36px 22px;font-family:'Segoe UI',system-ui,sans-serif;background:#0f172a;color:#e2e8f0}
+    h1{margin:0 0 8px;font-size:28px;color:#ffffff;letter-spacing:-.02em}
+    .muted{color:#94a3b8;font-size:14px}
+    .summary{display:flex;gap:16px;flex-wrap:wrap;margin:24px 0}
+    .metric{min-width:170px;padding:18px 22px;border:1px solid #334155;border-radius:12px;background:#1e293b}
+    .metric strong{display:block;font-size:26px;color:#38bdf8}
+    .metric span{color:#94a3b8;font-size:13px}
+    .metric.passed strong{color:#4ade80}
+    .metric.failed strong{color:#f87171}
+    .scenario{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(260px,38%);gap:20px;margin:16px 0;padding:20px;border:1px solid #334155;border-radius:12px;background:#1e293b}
+    .scenario h2{margin:8px 0;font-size:17px;color:#f8fafc}
+    .scenario p{color:#cbd5e1;font-size:14px;line-height:1.5}
+    .badge{display:inline-block;padding:5px 10px;border-radius:20px;background:rgba(74,222,128,0.15);color:#4ade80;border:1px solid rgba(74,222,128,0.3);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.07em}
+    .badge.fail{background:rgba(248,113,113,0.15);color:#f87171;border:1px solid rgba(248,113,113,0.3)}
+    details{margin:10px 0;color:#94a3b8;font-size:13px;overflow-wrap:anywhere}
+    .duration{color:#64748b;font-size:12px}
+    img{display:block;width:100%;height:auto;border:1px solid #475569;border-radius:8px}
+    @media(max-width:800px){body{padding:24px 14px}.scenario{grid-template-columns:1fr}.scenario img{max-width:560px}}
+  </style>
+</head>
+<body>
+  <h1>Reporte de Pruebas Automatizadas · GestorFinanzas</h1>
+  <p class="muted">Selenium WebDriver · NUnit · https://localhost:7098 · Ejecutado 2026-12-02 04:48:37</p>
+  <section class="summary" aria-label="Resumen">
+    <div class="metric"><strong>5</strong><span>Escenarios ejecutados</span></div>
+    <div class="metric passed"><strong>5</strong><span>Correctos</span></div>
+    <div class="metric failed"><strong>0</strong><span>Fallidos</span></div>
+  </section>
+  <article class="scenario">
+    <div>
+      <span class="badge">Correcto</span>
+      <h2>Test01_ModuloRegistro</h2>
+      <p>Registro de un nuevo usuario y redirecci&#243;n al formulario de Login.</p>
+      <details><summary>Detalle técnico</summary><p>Escenario completado y verificado correctamente.</p></details>
+      <span class="duration">Hora: 04:48:11</span>
+    </div>
+    <div><img src="screenshots/01_Registro_044811.png" alt="Captura Test01_ModuloRegistro" /></div>
+  </article>
+  <article class="scenario">
+    <div>
+      <span class="badge">Correcto</span>
+      <h2>Test02_ModuloLogin</h2>
+      <p>Inicio de sesi&#243;n con credenciales v&#225;lidas y apertura del Dashboard.</p>
+      <details><summary>Detalle técnico</summary><p>Escenario completado y verificado correctamente.</p></details>
+      <span class="duration">Hora: 04:48:17</span>
+    </div>
+    <div><img src="screenshots/02_Login_044817.png" alt="Captura Test02_ModuloLogin" /></div>
+  </article>
+  <article class="scenario">
+    <div>
+      <span class="badge">Correcto</span>
+      <h2>Test03_ModuloDashboard</h2>
+      <p>Visualizaci&#243;n de tarjetas KPI (Ingresos, Gastos y Balance Disponible) y tabla de movimientos.</p>
+      <details><summary>Detalle técnico</summary><p>Escenario completado y verificado correctamente.</p></details>
+      <span class="duration">Hora: 04:48:23</span>
+    </div>
+    <div><img src="screenshots/03_Dashboard_044823.png" alt="Captura Test03_ModuloDashboard" /></div>
+  </article>
+  <article class="scenario">
+    <div>
+      <span class="badge">Correcto</span>
+      <h2>Test04_ModuloGastos</h2>
+      <p>Registro y eliminaci&#243;n de un gasto variable en SQLite.</p>
+      <details><summary>Detalle técnico</summary><p>Escenario completado y verificado correctamente.</p></details>
+      <span class="duration">Hora: 04:48:30</span>
+    </div>
+    <div><img src="screenshots/04_Gastos_044829.png" alt="Captura Test04_ModuloGastos" /></div>
+  </article>
+  <article class="scenario">
+    <div>
+      <span class="badge">Correcto</span>
+      <h2>Test05_ModuloIngresos</h2>
+      <p>Validaci&#243;n de monto mayor a cero y registro de un ingreso activo.</p>
+      <details><summary>Detalle técnico</summary><p>Escenario completado y verificado correctamente.</p></details>
+      <span class="duration">Hora: 04:48:36</span>
+    </div>
+    <div><img src="screenshots/05_Ingresos_044836.png" alt="Captura Test05_ModuloIngresos" /></div>
+  </article>
+</body>
+</html>

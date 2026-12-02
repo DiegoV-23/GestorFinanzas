@@ -16,7 +16,7 @@ builder.Services.AddScoped<IDashboardService, DashboardService>();
 builder.Services.AddScoped<IGastoService, GastoService>();
 builder.Services.AddScoped<IIngresoService, IngresoService>();
 
-// Sesiones para mantener al usuario autenticado
+
 builder.Services.AddSession();
 
 var app = builder.Build();
