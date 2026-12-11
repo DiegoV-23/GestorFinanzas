@@ -27,61 +27,161 @@
 </head>
 <body>
   <h1>Reporte de Pruebas Automatizadas · GestorFinanzas</h1>
-  <p class="muted">Selenium WebDriver · NUnit · https://localhost:7098 · Ejecutado 2026-12-02 04:48:37</p>
+  <p class="muted">Selenium WebDriver · NUnit · https://localhost:7098 · Ejecutado 2026-12-10 20:30:15</p>
   <section class="summary" aria-label="Resumen">
-    <div class="metric"><strong>5</strong><span>Escenarios ejecutados</span></div>
-    <div class="metric passed"><strong>5</strong><span>Correctos</span></div>
+    <div class="metric"><strong>15</strong><span>Escenarios ejecutados</span></div>
+    <div class="metric passed"><strong>15</strong><span>Correctos</span></div>
     <div class="metric failed"><strong>0</strong><span>Fallidos</span></div>
   </section>
   <article class="scenario">
     <div>
       <span class="badge">Correcto</span>
-      <h2>Test01_ModuloRegistro</h2>
-      <p>Registro de un nuevo usuario y redirecci&#243;n al formulario de Login.</p>
+      <h2>Test01_ModuloRegistro_CaminoFeliz</h2>
+      <p>Camino Feliz (RF-01): Registro de un nuevo usuario y redirecci&#243;n al formulario de Login.</p>
       <details><summary>Detalle técnico</summary><p>Escenario completado y verificado correctamente.</p></details>
-      <span class="duration">Hora: 04:48:11</span>
+      <span class="duration">Hora: 20:28:02</span>
     </div>
-    <div><img src="screenshots/01_Registro_044811.png" alt="Captura Test01_ModuloRegistro" /></div>
+    <div><img src="screenshots/01_Registro_CaminoFeliz202802.png" alt="Captura Test01_ModuloRegistro_CaminoFeliz" /></div>
   </article>
   <article class="scenario">
     <div>
       <span class="badge">Correcto</span>
-      <h2>Test02_ModuloLogin</h2>
-      <p>Inicio de sesi&#243;n con credenciales v&#225;lidas y apertura del Dashboard.</p>
+      <h2>Test02_ModuloRegistro_Negativa_CorreoDuplicado</h2>
+      <p>Prueba Negativa (RF-01): Intento de registro con correo ya existente (admin@correo.com) y bloqueo del sistema.</p>
       <details><summary>Detalle técnico</summary><p>Escenario completado y verificado correctamente.</p></details>
-      <span class="duration">Hora: 04:48:17</span>
+      <span class="duration">Hora: 20:28:10</span>
     </div>
-    <div><img src="screenshots/02_Login_044817.png" alt="Captura Test02_ModuloLogin" /></div>
+    <div><img src="screenshots/02_Registro_Negativa202810.png" alt="Captura Test02_ModuloRegistro_Negativa_CorreoDuplicado" /></div>
   </article>
   <article class="scenario">
     <div>
       <span class="badge">Correcto</span>
-      <h2>Test03_ModuloDashboard</h2>
-      <p>Visualizaci&#243;n de tarjetas KPI (Ingresos, Gastos y Balance Disponible) y tabla de movimientos.</p>
+      <h2>Test03_ModuloRegistro_Limite_CamposVacios</h2>
+      <p>Prueba de L&#237;mites (RF-01): Env&#237;o del formulario de registro en la frontera m&#237;nima (0 caracteres / campos vac&#237;os).</p>
       <details><summary>Detalle técnico</summary><p>Escenario completado y verificado correctamente.</p></details>
-      <span class="duration">Hora: 04:48:23</span>
+      <span class="duration">Hora: 20:28:17</span>
     </div>
-    <div><img src="screenshots/03_Dashboard_044823.png" alt="Captura Test03_ModuloDashboard" /></div>
+    <div><img src="screenshots/03_Registro_Limite202817.png" alt="Captura Test03_ModuloRegistro_Limite_CamposVacios" /></div>
   </article>
   <article class="scenario">
     <div>
       <span class="badge">Correcto</span>
-      <h2>Test04_ModuloGastos</h2>
-      <p>Registro y eliminaci&#243;n de un gasto variable en SQLite.</p>
+      <h2>Test04_ModuloLogin_CaminoFeliz</h2>
+      <p>Camino Feliz (RF-02): Inicio de sesi&#243;n con credenciales v&#225;lidas y apertura del Dashboard.</p>
       <details><summary>Detalle técnico</summary><p>Escenario completado y verificado correctamente.</p></details>
-      <span class="duration">Hora: 04:48:30</span>
+      <span class="duration">Hora: 20:28:27</span>
     </div>
-    <div><img src="screenshots/04_Gastos_044829.png" alt="Captura Test04_ModuloGastos" /></div>
+    <div><img src="screenshots/04_Login_CaminoFeliz202827.png" alt="Captura Test04_ModuloLogin_CaminoFeliz" /></div>
   </article>
   <article class="scenario">
     <div>
       <span class="badge">Correcto</span>
-      <h2>Test05_ModuloIngresos</h2>
-      <p>Validaci&#243;n de monto mayor a cero y registro de un ingreso activo.</p>
+      <h2>Test05_ModuloLogin_Negativa_CredencialesIncorrectas</h2>
+      <p>Prueba Negativa (RF-02): Rechazo de acceso ante contrase&#241;a incorrecta.</p>
       <details><summary>Detalle técnico</summary><p>Escenario completado y verificado correctamente.</p></details>
-      <span class="duration">Hora: 04:48:36</span>
+      <span class="duration">Hora: 20:28:36</span>
     </div>
-    <div><img src="screenshots/05_Ingresos_044836.png" alt="Captura Test05_ModuloIngresos" /></div>
+    <div><img src="screenshots/05_Login_Negativa202836.png" alt="Captura Test05_ModuloLogin_Negativa_CredencialesIncorrectas" /></div>
+  </article>
+  <article class="scenario">
+    <div>
+      <span class="badge">Correcto</span>
+      <h2>Test06_ModuloLogin_Limite_AccesoSinSesion</h2>
+      <p>Prueba de L&#237;mites / Seguridad (RF-02): Bloqueo de acceso directo por URL a rutas internas (/Gastos) sin sesi&#243;n activa.</p>
+      <details><summary>Detalle técnico</summary><p>Escenario completado y verificado correctamente.</p></details>
+      <span class="duration">Hora: 20:28:43</span>
+    </div>
+    <div><img src="screenshots/06_Login_Limite_SinSesion202843.png" alt="Captura Test06_ModuloLogin_Limite_AccesoSinSesion" /></div>
+  </article>
+  <article class="scenario">
+    <div>
+      <span class="badge">Correcto</span>
+      <h2>Test07_ModuloDashboard_CaminoFeliz</h2>
+      <p>Camino Feliz (RF-03): Visualizaci&#243;n de tarjetas KPI (Ingresos, Gastos y Balance Disponible) y tabla de movimientos.</p>
+      <details><summary>Detalle técnico</summary><p>Escenario completado y verificado correctamente.</p></details>
+      <span class="duration">Hora: 20:28:52</span>
+    </div>
+    <div><img src="screenshots/07_Dashboard_CaminoFeliz202852.png" alt="Captura Test07_ModuloDashboard_CaminoFeliz" /></div>
+  </article>
+  <article class="scenario">
+    <div>
+      <span class="badge">Correcto</span>
+      <h2>Test08_ModuloDashboard_Negativa_AislamientoDatos</h2>
+      <p>Prueba Negativa / Aislamiento (RF-03): Verificaci&#243;n de que una cuenta nueva no visualice movimientos de otros usuarios.</p>
+      <details><summary>Detalle técnico</summary><p>Escenario completado y verificado correctamente.</p></details>
+      <span class="duration">Hora: 20:29:03</span>
+    </div>
+    <div><img src="screenshots/08_Dashboard_Negativa_Aislamiento202903.png" alt="Captura Test08_ModuloDashboard_Negativa_AislamientoDatos" /></div>
+  </article>
+  <article class="scenario">
+    <div>
+      <span class="badge">Correcto</span>
+      <h2>Test09_ModuloDashboard_Limite_EstadoInicialCero</h2>
+      <p>Prueba de L&#237;mites (RF-03): Verificaci&#243;n del balance inicial en frontera RD$ 0.00 para una cuenta nueva sin registros.</p>
+      <details><summary>Detalle técnico</summary><p>Escenario completado y verificado correctamente.</p></details>
+      <span class="duration">Hora: 20:29:13</span>
+    </div>
+    <div><img src="screenshots/09_Dashboard_Limite_Cero202913.png" alt="Captura Test09_ModuloDashboard_Limite_EstadoInicialCero" /></div>
+  </article>
+  <article class="scenario">
+    <div>
+      <span class="badge">Correcto</span>
+      <h2>Test10_ModuloGastos_CaminoFeliz</h2>
+      <p>Camino Feliz (RF-04): Registro y eliminaci&#243;n de un gasto variable en SQLite.</p>
+      <details><summary>Detalle técnico</summary><p>Escenario completado y verificado correctamente.</p></details>
+      <span class="duration">Hora: 20:29:27</span>
+    </div>
+    <div><img src="screenshots/10_Gastos_CaminoFeliz202926.png" alt="Captura Test10_ModuloGastos_CaminoFeliz" /></div>
+  </article>
+  <article class="scenario">
+    <div>
+      <span class="badge">Correcto</span>
+      <h2>Test11_ModuloGastos_Negativa_MontoNegativo</h2>
+      <p>Prueba Negativa (RF-04): Rechazo al intentar registrar un gasto con monto negativo (-500).</p>
+      <details><summary>Detalle técnico</summary><p>Escenario completado y verificado correctamente.</p></details>
+      <span class="duration">Hora: 20:29:37</span>
+    </div>
+    <div><img src="screenshots/11_Gastos_Negativa202937.png" alt="Captura Test11_ModuloGastos_Negativa_MontoNegativo" /></div>
+  </article>
+  <article class="scenario">
+    <div>
+      <span class="badge">Correcto</span>
+      <h2>Test12_ModuloGastos_Limite_MontoCero</h2>
+      <p>Prueba de L&#237;mites (RF-04): Evaluaci&#243;n de frontera inferior rechazando gasto con monto 0.</p>
+      <details><summary>Detalle técnico</summary><p>Escenario completado y verificado correctamente.</p></details>
+      <span class="duration">Hora: 20:29:45</span>
+    </div>
+    <div><img src="screenshots/12_Gastos_Limite202945.png" alt="Captura Test12_ModuloGastos_Limite_MontoCero" /></div>
+  </article>
+  <article class="scenario">
+    <div>
+      <span class="badge">Correcto</span>
+      <h2>Test13_ModuloIngresos_CaminoFeliz</h2>
+      <p>Camino Feliz (RF-05): Validaci&#243;n de monto mayor a cero y registro de un ingreso activo.</p>
+      <details><summary>Detalle técnico</summary><p>Escenario completado y verificado correctamente.</p></details>
+      <span class="duration">Hora: 20:29:54</span>
+    </div>
+    <div><img src="screenshots/13_Ingresos_CaminoFeliz202954.png" alt="Captura Test13_ModuloIngresos_CaminoFeliz" /></div>
+  </article>
+  <article class="scenario">
+    <div>
+      <span class="badge">Correcto</span>
+      <h2>Test14_ModuloIngresos_Negativa_MontoNegativo</h2>
+      <p>Prueba Negativa (RF-05): Rechazo al intentar registrar un ingreso con monto negativo (-100).</p>
+      <details><summary>Detalle técnico</summary><p>Escenario completado y verificado correctamente.</p></details>
+      <span class="duration">Hora: 20:30:04</span>
+    </div>
+    <div><img src="screenshots/14_Ingresos_Negativa203004.png" alt="Captura Test14_ModuloIngresos_Negativa_MontoNegativo" /></div>
+  </article>
+  <article class="scenario">
+    <div>
+      <span class="badge">Correcto</span>
+      <h2>Test15_ModuloIngresos_Limite_MontoCero</h2>
+      <p>Prueba de L&#237;mites (RF-05): Evaluaci&#243;n de frontera inferior rechazando ingreso con monto 0.</p>
+      <details><summary>Detalle técnico</summary><p>Escenario completado y verificado correctamente.</p></details>
+      <span class="duration">Hora: 20:30:14</span>
+    </div>
+    <div><img src="screenshots/15_Ingresos_Limite203014.png" alt="Captura Test15_ModuloIngresos_Limite_MontoCero" /></div>
   </article>
 </body>
 </html>
